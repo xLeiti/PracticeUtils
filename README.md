@@ -85,7 +85,7 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
 
 > <img width="1920" height="1080" alt="20261212015140_1" src="https://github.com/user-attachments/assets/c96f06aa-f6ca-44c3-a9aa-7ced06e0177d" />
 >
-> Settings: Every setting in one place.
+> Settings: All settings in one place.
 
 ---
 
