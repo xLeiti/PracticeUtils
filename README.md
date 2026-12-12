@@ -343,7 +343,7 @@ Change them in the settings window, or with `settings --<setting> <value>`. To k
 | `toolbar_help` | on | on/off | The help line above the toolbar. |
 | **SOUNDS** | | | |
 | `play_sounds` | on | on/off | Play the script's sounds. Off: no sounds at all. |
-| `sound_volume` | 0.15 | 0-1 | Volume of the host's sounds (sets `snd_toolvolume` before each one). |
+| `sound_volume` | 0.2 | 0-1 | Volume of the host's sounds (sets `snd_toolvolume` before each one). |
 | `ai_voices` | on | on/off | Spoken confirmations. Off: a generic feedback sound instead. |
 | `no_ambient_sound` | off | on/off | Turns off the map's ambient sound until the map is loaded again. |
 | **LOGGING** | | | |
