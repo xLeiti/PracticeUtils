@@ -6,7 +6,7 @@ A practice sandbox for **Counter-Strike 2**, built only with tools provided by V
  
 PracticeUtils turns any map into your own practice server. Save positions and jump between them, place and control bots, rethrow every grenade from a rolling grenade history, record whole executes with up to ten players and play them back, or let LineupFinder search for throws that land exactly where you want them to land. Further QoL improvements include NoBlind, QuickSpectate, QuickTeamSwitch, RestoreProps, a Keypress-Overlay and an extensive grenade and damage logging.
  
-> <img width="1920" height="1080" alt="20CDF0~1" src="https://github.com/user-attachments/assets/90d632a9-a3d7-4c5a-b501-63f4cdf3ea56" />
+<img width="1920" height="1080" alt="20CDF0~1" src="https://github.com/user-attachments/assets/90d632a9-a3d7-4c5a-b501-63f4cdf3ea56" />
  
  
 ## Contents
@@ -47,45 +47,45 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
  
 ## Screenshots
  
-> <img width="1920" height="1080" alt="20261211235931_1" src="https://github.com/user-attachments/assets/e546a7e9-c3b2-4481-ae51-b72dace0dcaa" />
->
-> Everything is one button click away.
+<img width="1920" height="1080" alt="20261211235931_1" src="https://github.com/user-attachments/assets/e546a7e9-c3b2-4481-ae51-b72dace0dcaa" />
+
+*Everything is one button click away.*
  
-> <img width="1920" height="1080" alt="20261212000225_1" src="https://github.com/user-attachments/assets/07677e8a-2d85-4dc9-93b9-93f7c72e7de3" />
->
-> Aim at a spawn or position marker and press [USE] or [ATTACK] to teleport.
+<img width="1920" height="1080" alt="20261212000225_1" src="https://github.com/user-attachments/assets/07677e8a-2d85-4dc9-93b9-93f7c72e7de3" />
+
+*Aim at a spawn or position marker and press [USE] or [ATTACK] to teleport.*
  
-> <img width="1920" height="1080" alt="20261212011953_1" src="https://github.com/user-attachments/assets/f585f37e-823b-466c-af54-530231658912" />
->
-> Manage Replay: The paths of every recorded role.
+<img width="1920" height="1080" alt="20261212011953_1" src="https://github.com/user-attachments/assets/f585f37e-823b-466c-af54-530231658912" />
+
+*Manage Replay: The paths of every recorded role.*
  
-> <img width="1920" height="1080" alt="20261212012524_1" src="https://github.com/user-attachments/assets/4c90811f-56db-420f-89ad-1b2a37919daa" />
->
-> LineupFinder: Searching for throws into the target zones.
+<img width="1920" height="1080" alt="20261212012524_1" src="https://github.com/user-attachments/assets/4c90811f-56db-420f-89ad-1b2a37919daa" />
+
+*LineupFinder: Searching for throws into the target zones.*
  
-> <img width="1920" height="1080" alt="20261212013114_1" src="https://github.com/user-attachments/assets/562a9f84-2820-4d31-a06e-ee820d2f479b" />
->
-> Grenade History: The last 30 grenades, saved per map in a rolling history, ready to be rethrown.
+<img width="1920" height="1080" alt="20261212013114_1" src="https://github.com/user-attachments/assets/562a9f84-2820-4d31-a06e-ee820d2f479b" />
+
+*Grenade History: The last 30 grenades, saved per map in a rolling history, ready to be rethrown.*
  
-> <img width="1920" height="1080" alt="20261212013723_1" src="https://github.com/user-attachments/assets/74ad76c4-6358-466f-9d3c-47220e26ed13" />
->
-> Easily create CSAFAP Hub Lineups with the export tool.
+<img width="1920" height="1080" alt="20261212013723_1" src="https://github.com/user-attachments/assets/74ad76c4-6358-466f-9d3c-47220e26ed13" />
+
+*Easily create CSAFAP Hub Lineups with the export tool.*
  
-> <img width="1920" height="1080" alt="20261212014359_1" src="https://github.com/user-attachments/assets/97f8c66d-a0a9-4a06-beb4-95484852694b" />
->
-> Damage, flashes, air time, spotted and counter-strafe logging.
+<img width="1920" height="1080" alt="20261212014359_1" src="https://github.com/user-attachments/assets/97f8c66d-a0a9-4a06-beb4-95484852694b" />
+
+*Damage, flashes, air time, spotted and counter-strafe logging.*
  
-> <img width="1920" height="1080" alt="20261212014647_1" src="https://github.com/user-attachments/assets/6c0ee5a0-355b-4939-a122-1e63cba7350f" />
->
-> See keypresses, speed and position of whoever you spectate.
+<img width="1920" height="1080" alt="20261212014647_1" src="https://github.com/user-attachments/assets/6c0ee5a0-355b-4939-a122-1e63cba7350f" />
+
+*See keypresses, speed and position of whoever you spectate.*
  
-> <img width="1920" height="1080" alt="20261212014949_1" src="https://github.com/user-attachments/assets/22419646-d5b1-4665-bcb4-cec73fb5b5fb" />
->
-> Weapon Menu: Equip every weapon or knife.
+<img width="1920" height="1080" alt="20261212014949_1" src="https://github.com/user-attachments/assets/22419646-d5b1-4665-bcb4-cec73fb5b5fb" />
+
+*Weapon Menu: Equip every weapon or knife.*
  
-> <img width="1920" height="1080" alt="20261212015140_1" src="https://github.com/user-attachments/assets/c96f06aa-f6ca-44c3-a9aa-7ced06e0177d" />
->
-> Settings: All settings in one place.
+<img width="1920" height="1080" alt="20261212015140_1" src="https://github.com/user-attachments/assets/c96f06aa-f6ca-44c3-a9aa-7ced06e0177d" />
+
+*Settings: All settings in one place.*
  
 ---
  
@@ -110,6 +110,8 @@ On the **General** tab, scroll down to **Launch Options** and add:
 ```
 -disable_workshop_command_filtering +exec practiceutils/main
 ```
+
+`-disable_workshop_command_filtering` is required for the script to work on workshop maps.
 
 <img width="1280" height="720" alt="2-launch-options (1)" src="https://github.com/user-attachments/assets/488ecde1-bcf8-48d5-853c-07c62caf9fcb" />
 
@@ -137,6 +139,7 @@ Open the downloaded zip and drag the **`practiceutils`** folder into `cfg`.
 
 <img width="1280" height="720" alt="5-copy-practiceutils" src="https://github.com/user-attachments/assets/bdc76422-4a08-48e6-b5fb-6d57efcfb54b" />
 
+
 > [!IMPORTANT]
 > Make sure `main.cfg` sits directly inside `cfg\practiceutils\` and not in a nested folder like `cfg\practiceutils\practiceutils\`.
 
@@ -158,6 +161,8 @@ Search the file for **`<YOUR_`** (<kbd>Ctrl</kbd> + <kbd>F</kbd>) and replace ev
 <img width="1280" height="720" alt="7-edit-binds" src="https://github.com/user-attachments/assets/aadaeb3e-4820-4acb-99de-ad6e7447fb21" />
 
 Save the file. That's it. Start Counter-Strike 2 and the config loads automatically.
+
+Join a offline map and press your `+practiceutils` key. Enjoy!
  
 ---
  
