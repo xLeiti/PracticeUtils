@@ -482,11 +482,11 @@ If you insist on leaving a donation: [**Steam Trade Link**](https://steamcommuni
  
 | | |
 |---|---|
-| **.FNScence** | Check out the 'CSAFAP HUB' website and his YouTube channel for hundreds of grenade lineups and advanced strategies! His work brought me into CS2 configs. |
-| **SneakyBikiMeh** | Helped a lot with feedback, ideas and styling. Watch out for 'Pragwee' - another cfg + cs_script project pushing the limits of what's possible. |
-| **Mii Fanboy** | Check out his cs_script tutorial series on YouTube. Episode 10 'Run your scripts in any map easily' inspired me to create PracticeUtils. |
-| **ValveResourceFormat** | Thanks to all the people working on the 'Source 2 Viewer'. Developing this script wouldn't be possible without their amazing work. |
-| **Aveyo** | I learned some advanced console tech from his cfgs. The logflag toggle is stolen from his benchmark config. |
+| [**.FNScence**](https://www.youtube.com/@FNScence) | Check out the 'CSAFAP HUB' website and his YouTube channel for hundreds of grenade lineups and advanced strategies! His work brought me into CS2 configs. |
+| [**SneakyBikiMeh**](https://github.com/sneakybikimeh) | Helped a lot with feedback, ideas and styling. Watch out for 'Pragwee' - another cfg + cs_script project pushing the limits of what's possible. |
+| [**Mii Fanboy**](https://www.youtube.com/@miifanboy) | Check out his cs_script tutorial series on YouTube. Episode 10 'Run your scripts in any map easily' inspired me to create PracticeUtils. |
+| [**ValveResourceFormat**](https://github.com/ValveResourceFormat) | Thanks to all the people working on the 'Source 2 Viewer'. Developing this script wouldn't be possible without their amazing work. |
+| [**Aveyo**](https://github.com/AveYo) | I learned some advanced console tech from his cfgs. The logflag toggle is stolen from his benchmark config. |
 | **LLMs** | DeepSeek and Claude were used to speed up the development. |
 | **TTS** | Kokoro was used to generate the AI voices. |
  
