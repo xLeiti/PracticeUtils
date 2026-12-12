@@ -177,7 +177,7 @@ Press **[RELOAD]** to open the toolbar. The hint line at the bottom of the scree
 | [INSPECT] | A second action in some menus (delete, teleport, ...). |
 | `menu_left` / `menu_right` | Move through the menu. |
 
-The toolbar is built so your mouse focus is never unnecessarily taken away. Instead of navigating bulky menus, you control everything with the keys above—keeping your hands on your mouse and keyboard at all times.
+The toolbar is built so your mouse focus is never unnecessarily taken away. Instead of navigating bulky menus, you control everything with the keys above—keeping your hands on your mouse and keyboard at all time.
 
 Almost everything also has a console command. Type `practiceutils` in the console for the full list.
  
