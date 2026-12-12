@@ -326,7 +326,7 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
 > [InputService] exec: couldn't exec '{*}cfg/practiceutils/main.cfg', unable to read file
 > ```
 >
-> Most likely you accidentally placed it in the directory for the old game CS:GO (instead of CS2), or you are still using the depricated testscript launch option.
+> Most likely you accidentally placed it in the directory for the old game CS:GO (instead of CS2).
 >
 > `..\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg\practiceutils` ✅
 >
