@@ -21,7 +21,7 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
 - [Custom spawns](#custom-spawns)
 - [**FAQ**](#faq)
 - [Pricing](#pricing)
-- [Credits](#credits)
+- [Shoutouts](#shoutouts)
 - [Links](#links)
  
 ---
@@ -53,19 +53,19 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
  
 > <img width="1920" height="1080" alt="20261212000225_1" src="https://github.com/user-attachments/assets/07677e8a-2d85-4dc9-93b9-93f7c72e7de3" />
 >
-> Aim at a spawn or position marker and press [USE] to teleport.
+> Aim at a spawn or position marker and press [USE] or [ATTACK] to teleport.
  
 > <img width="1920" height="1080" alt="20261212011953_1" src="https://github.com/user-attachments/assets/f585f37e-823b-466c-af54-530231658912" />
 >
-> The paths and grenades of every recorded role.
+> Manage Replay: The paths of every recorded role.
  
 > <img width="1920" height="1080" alt="20261212012524_1" src="https://github.com/user-attachments/assets/4c90811f-56db-420f-89ad-1b2a37919daa" />
 >
-> LineupFinder searching for throws into the target zones.
+> LineupFinder: Searching for throws into the target zones.
  
 > <img width="1920" height="1080" alt="20261212013114_1" src="https://github.com/user-attachments/assets/562a9f84-2820-4d31-a06e-ee820d2f479b" />
 >
-> The last 30 grenades, saved per map in a rolling history, ready to be rethrown.
+> Grenade History: The last 30 grenades, saved per map in a rolling history, ready to be rethrown.
  
 > <img width="1920" height="1080" alt="20261212013723_1" src="https://github.com/user-attachments/assets/74ad76c4-6358-466f-9d3c-47220e26ed13" />
 >
@@ -77,11 +77,11 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
  
 > <img width="1920" height="1080" alt="20261212014647_1" src="https://github.com/user-attachments/assets/6c0ee5a0-355b-4939-a122-1e63cba7350f" />
 >
-> See keypresses, speed and position of whoever you watch.
+> See keypresses, speed and position of whoever you spectate.
  
 > <img width="1920" height="1080" alt="20261212014949_1" src="https://github.com/user-attachments/assets/22419646-d5b1-4665-bcb4-cec73fb5b5fb" />
 >
-> Weapon Menu: Equip every weapon and every knife.
+> Weapon Menu: Equip every weapon or knife.
  
 > <img width="1920" height="1080" alt="20261212015140_1" src="https://github.com/user-attachments/assets/c96f06aa-f6ca-44c3-a9aa-7ced06e0177d" />
 >
@@ -286,7 +286,7 @@ Change them in the settings window, or with `settings --<setting> <value>`. To k
 ## Custom spawns
  
 On unsuported maps the script automatically places spawnssquares at any spawn location, that includes wingman and casual spawns. 
-For only competitive spawns you can add official support to your map, by creating a map‑specific cfg file at `\game\csgo\cfg\practiceutils\maps`.
+For only competitive spawns you can add official support to a map, by creating a map‑specific cfg file at `\game\csgo\cfg\practiceutils\maps`.
  
 Spawns are added with this command:
  
@@ -391,7 +391,7 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
  
 **Q14: I found a bug or have an idea. Where do I go?**
  
-> For bugs open a ticket on here on github. Enable DebugMode if possible and attach the your console log and a screenshot if possible. For feature discussions join  [CSAFAP Discord](https://discord.com/invite/FdRTp3XaCG).
+> For bugs open a ticket here on github. Enable DebugMode if possible and attach the your console log and a screenshot/recording. For feature discussions join  [CSAFAP Discord](https://discord.com/invite/FdRTp3XaCG).
  
 ---
  
@@ -399,13 +399,13 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
  
 **PracticeUtils is strictly non-commercial, so absolutely free!**
  
-I've created this project as an easy-to-install and easy-to-use alternative to all the subscription based cssharp practice tools.
+I've created this project as an easy-to-install and easy-to-use alternative to all the subscription based practice tools, which are usually written in cssharp.
  
-If you want to support this passion project, feel free to leave a star.
+If you want to support this passion project, feel free to leave a star on this repo.
  
 If you insist on leaving a donation: [**Steam Trade Link**](https://steamcommunity.com/tradeoffer/new/?partner=147615456&token=BeNwKutA)
  
-## Credits
+## Shoutouts
  
 | | |
 |---|---|
@@ -414,7 +414,8 @@ If you insist on leaving a donation: [**Steam Trade Link**](https://steamcommuni
 | **Mii Fanboy** | Check out his cs_script tutorial series on youtube. Episode 10 'Run your scripts in any map easily' inspired me to create PracticeUtils. |
 | **ValveResourceFormat** | Thanks to all the people working on the 'Source 2 Viewer'. Developing this script wouldn't be possible without their amazing work. |
 | **Aveyo** | I learned some advanced console tech from his cfgs. The logflag toggle is stolen from his benchmark config. |
-| **LLMs** | Deepseek and Claude were used to speed up the Development. Kokoro was used to generate the AI voices. |
+| **LLMs** | Deepseek and Claude were used to speed up the Development. |
+| **TTS** | Kokoro was used to generate the AI voices. |
  
 ## Links
  
