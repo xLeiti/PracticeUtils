@@ -1,16 +1,16 @@
 # PracticeUtils
-
+ 
 A practice sandbox for **Counter-Strike 2**, built only with tools provided by Valve. Pushing the limits of what is possible with configs, cs_script and bot-ai.
-
+ 
 > **Author:** Leiti
-
+ 
 PracticeUtils turns any map into your own practice server. Save positions and jump between them, place and control bots, rethrow every grenade from a rolling grenade history, record whole executes with up to ten players and play them back, or let LineupFinder search for throws that land exactly where you want them to land. Further QoL improvements include NoBlind, QuickSpectate, QuickTeamSwitch, RestoreProps, a Keypress-Overlay and an extensive grenade and damage logging.
-
+ 
 > <img width="1920" height="1080" alt="20CDF0~1" src="https://github.com/user-attachments/assets/90d632a9-a3d7-4c5a-b501-63f4cdf3ea56" />
-
-
+ 
+ 
 ## Contents
-
+ 
 - [Features](#features)
 - [Screenshots](#screenshots)
 - [**Installation**](#installation)
@@ -23,11 +23,11 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
 - [Pricing](#pricing)
 - [Credits](#credits)
 - [Links](#links)
-
+ 
 ---
-
+ 
 ## Features
-
+ 
 - **Positions**: save up to 10 positions per map and teleport to them with the toolbar, a menu, or by aiming at their triangles in the world. Spawn points show up as squares.
 - **Teleports**: move any player or bot to any player, bot or saved position, swap places, or go back to where you were.
 - **Bots**: place them on your positions or where you aim, make them shoot, scope, use, duck or inspect, and give them your weapon with [USE].
@@ -42,78 +42,78 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
 - **Weapon menu**: every weapon and every knife.
 - **Keypress overlay**: your keys, speed and position on screen, wherever you want it.
 - **Settings window**: every setting with a description, the message history and the changelog.
-
+ 
 ---
-
+ 
 ## Screenshots
-
+ 
 > <img width="1920" height="1080" alt="20261211235931_1" src="https://github.com/user-attachments/assets/e546a7e9-c3b2-4481-ae51-b72dace0dcaa" />
 >
 > Everything is one button click away.
-
+ 
 > <img width="1920" height="1080" alt="20261212000225_1" src="https://github.com/user-attachments/assets/07677e8a-2d85-4dc9-93b9-93f7c72e7de3" />
 >
 > Aim at a spawn or position marker and press [USE] to teleport.
-
+ 
 > <img width="1920" height="1080" alt="20261212011953_1" src="https://github.com/user-attachments/assets/f585f37e-823b-466c-af54-530231658912" />
 >
 > The paths and grenades of every recorded role.
-
+ 
 > <img width="1920" height="1080" alt="20261212012524_1" src="https://github.com/user-attachments/assets/4c90811f-56db-420f-89ad-1b2a37919daa" />
 >
 > LineupFinder searching for throws into the target zones.
-
+ 
 > <img width="1920" height="1080" alt="20261212013114_1" src="https://github.com/user-attachments/assets/562a9f84-2820-4d31-a06e-ee820d2f479b" />
 >
 > The last 30 grenades, saved per map in a rolling history, ready to be rethrown.
-
+ 
 > <img width="1920" height="1080" alt="20261212013723_1" src="https://github.com/user-attachments/assets/74ad76c4-6358-466f-9d3c-47220e26ed13" />
 >
 > Easily create CSAFAP Hub Lineups with the export tool.
-
+ 
 > <img width="1920" height="1080" alt="20261212014359_1" src="https://github.com/user-attachments/assets/97f8c66d-a0a9-4a06-beb4-95484852694b" />
 >
 > Damage, flashes, air time, spotted and counter-strafe logging.
-
+ 
 > <img width="1920" height="1080" alt="20261212014647_1" src="https://github.com/user-attachments/assets/6c0ee5a0-355b-4939-a122-1e63cba7350f" />
 >
 > See keypresses, speed and position of whoever you watch.
-
+ 
 > <img width="1920" height="1080" alt="20261212014949_1" src="https://github.com/user-attachments/assets/22419646-d5b1-4665-bcb4-cec73fb5b5fb" />
 >
 > Weapon Menu: Equip every weapon and every knife.
-
+ 
 > <img width="1920" height="1080" alt="20261212015140_1" src="https://github.com/user-attachments/assets/c96f06aa-f6ca-44c3-a9aa-7ced06e0177d" />
 >
 > Settings: All settings in one place.
-
+ 
 ---
-
+ 
 ## Installation
-
+ 
 > **To do:** installation instructions.
-
+ 
 ---
-
+ 
 ## Controls
-
+ 
 Press **[RELOAD]** to open the toolbar. The hint line at the bottom of the screen always shows the keys for whatever is open.
-
+ 
 | Key | Action |
 |---|---|
 | [RELOAD] | Opens the toolbar. In a menu: back, or close. |
 | [USE] | Selects, runs or toggles. |
 | [INSPECT] | A second action in some menus (delete, teleport, ...). |
 | `menu_left` / `menu_right` | Move through the menu. |
-
+ 
 Almost everything also has a console command. Type `practiceutils` in the console for the full list.
-
+ 
 ---
-
+ 
 ## Host and other players
-
+ 
 The toolbar, the menus, the settings window and the console commands are host only. Settings apply to the whole server: godmode, NoBlind, X-Ray and so on affect everybody.
-
+ 
 | Feature | Host | Other players |
 |---|---|---|
 | Toolbar, menus, settings window | yes | no |
@@ -127,11 +127,11 @@ The toolbar, the menus, the settings window and the console commands are host on
 | Rethrow buttons | own grenades | no |
 | Grenade history, air time, damage and flash lines | everybody's | everybody's |
 | Keypress overlay | own keys (ON) and the watched player's (SPEC) | the watched player's, while spectating |
-
+ 
 ---
-
+ 
 ## Commands
-
+ 
 | Command | Description |
 |---|---|
 | **General** | |
@@ -218,15 +218,15 @@ The toolbar, the menus, the settings window and the console commands are host on
 | `.switch` | Switches your team (keeps your position). |
 | `.spectate [name]` | Spectates a player; again to leave. |
 | `.equip [name] [weapon]` | Gives a bot a weapon (default: the one in your hand). |
-
+ 
 On/off arguments take `on`/`off`, `true`/`false`, `yes`/`no` or `1`/`0`; without one the toggle flips.
-
+ 
 ---
-
+ 
 ## Settings
-
+ 
 Change them in the settings window, or with `settings --<setting> <value>`. To keep them, export them from the settings window (EXPORT SETTINGS) into `settings.log`, which runs at every map start.
-
+ 
 | Setting | Default | Values | Description |
 |---|---|---|---|
 | **POS UTIL** | | | |
@@ -269,7 +269,9 @@ Change them in the settings window, or with `settings --<setting> <value>`. To k
 | `keypresses_y` | 690 | 0-8191 | Overlay position from the top edge. |
 | `toolbar_help` | on | on/off | The help line above the toolbar. |
 | **SOUNDS** | | | |
-| `play_sounds` | on | on/off | UI sounds. |
+| `play_sounds` | on | on/off | Play the script's sounds. Off: no sounds at all. |
+| `sound_volume` | 0.15 | 0-1 | Volume of the host's sounds (sets `snd_toolvolume` before each one). |
+| `ai_voices` | on | on/off | Spoken confirmations. Off: a generic feedback sound instead. |
 | `no_ambient_sound` | off | on/off | Turns off the map's ambient sound until the map is loaded again. |
 | **LOGGING** | | | |
 | `print_damage` | on | on/off | Damage lines. |
@@ -278,47 +280,47 @@ Change them in the settings window, or with `settings --<setting> <value>`. To k
 | `print_spotted` | off | on/off | Who spotted whom first. |
 | `print_counterstrafe` | off | on/off | Speed at the first shot of a burst. |
 | `message_lifetime` | 8 | 1-60 s | How long a line stays in the message feed. |
-
+ 
 ---
-
+ 
 ## Custom spawns
-
+ 
 On unsuported maps the script automatically places spawnssquares at any spawn location, that includes wingman and casual spawns. 
 For only competitive spawns you can add official support to your map, by creating a map‑specific cfg file at `\game\csgo\cfg\practiceutils\maps`.
-
+ 
 Spawns are added with this command:
-
+ 
 ```
 settings --addspawn { label "..." id "..." origin "x y z" angles "pitch yaw roll" color "r g b a" [idangle "pitch yaw roll"] [idcolor "r g b a"] }
 ```
-
+ 
 - `label`: the name shown on the square.
 - `id`: the number on the square.
 - `origin`, `angles`: where you spawn and where you look.
 - `color`: the square's color.
 - `idangle` (optional): how the number and square are turned. The default is `0 0 0`.
 - `idcolor` (optional): how the number is  colored. The default is white at half the square's alpha.
-
+ 
 ```
 settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angles "0 -27 0" color "222 155 53 255" }
 ```
-
+ 
 `settings --clearspawns` removes them again.
-
+ 
 ---
-
+ 
 ## FAQ
-
+ 
 **Q1: Is it safe to use PracticeUtils?**
-
+ 
 > Yes. PracticeUtils is built completely with tools provided by valve. It requires sv_cheats 1 to work, so it's limited to your local practice server.
-
+ 
 **Q2: Does it work on workshop maps?**
-
+ 
 > Yes, with the launch option `-disable_workshop_command_filtering`.
-
+ 
 **Q3: I get an error when trying to `exec practiceutils/main`, or when starting the game...?**
-
+ 
 > If you get following error, you put the practiceutils folder at the wrong location.
 >
 > ```
@@ -337,74 +339,74 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
 > `..\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg\practiceutils-main\practiceutils` ❌ 
 >
 > If you are on Liunx, make sure you wrote `exec practiceutils/main` correctly, as it is case sensitive.
-
+ 
 **Q4: Does it support multiplayer? Can my friends join me?**
-
+ 
 > Yes. The toolbar, the menus and the console commands are limited to the host. Everybody can use the position triangles and spawn squares, QuickSpectate, the chat commands and their own weapon menu, and gets recorded in replays. See [Host and other players](#host-and-other-players).
-
+ 
 **Q5: How do I open the toolbar?**
-
+ 
 > First activate PracticeUtils with `+practiceutils` or your defined bind, if not done already. Then press [RELOAD]. Navigate the toolbar with `menu_left` / `menu_right`, [USE] selects, [RELOAD] goes back. The line at the bottom of the screen always shows the keys for whatever is open. `menu_left` / `menu_right` need to be bound in the main.cfg. See [Installation](#installation)
-
+ 
 **Q6: How do I see all commands?**
-
+ 
 > Type `practiceutils` in the console. Every command can be bound to a key.
-
+ 
 **Q7: My settings are gone after a restart. How do I keep them?**
-
+ 
 > Open the settings window and click EXPORT SETTINGS. The script writes your changed settings into the console. Save them as `settings.log` with the console's "Save to Log" feature, then click TEST to check the file. From then on it runs at every map start. A gold dot marks settings that aren't exported yet.
-
+ 
 **Q8: Are my saved positions and the grenade history kept?**
-
+ 
 > Yes, per map.
-
+ 
 **Q9: How do I record an execute?**
-
+ 
 > 1. Open REPLAY in the toolbar and press Record. Everybody who isn't in noclip is recorded.
 > 2. Play your part and press [RELOAD] to finish.
 > 3. Record the next role. The roles you already have play along, so the timing fits.
 > 4. Press Replay: bots play every role back, with their movement, aim, shots, grenades, weapon switches and bomb plants.
 >
 > In Manage you can switch roles on and off, delete them and see their paths in the world.
-
+ 
 **Q10: How do I share a replay?**
-
+ 
 > Press EXPORT in REPLAY. The replays are written into the console; follow the instructions on screen to save them as a file ("Save to Log"). This file then can be shared with anyone. To load a replay file, press IMPORT and type the file name in the chat.
-
+ 
 **Q11: How do I use LineupFinder?**
-
+ 
 > 1. **Target**: first you need to define at least one target zone. Open the **Target** menu for that.
 > 2. **Scan**: set the yaw and pitch range and the angle step, then throw a grenade. Its technique (left, right or both clicks, jump, duck, W / A / S / D jump throws) is used for every simulated throw.
 > 3. Wait for the scan. [RELOAD] aborts and jumps to the **Results** menu if lineups were already found, [INSPECT] hides the simulated grenades.
 > 4. **Results**: step through the throws that landed in a zone; [USE] teleports you to the lineup. **Dump** prints them all to the console as setpos lines.
-
+ 
 **Q12: Can I make a scan faster?**
-
+ 
 > Scan a smaller yaw and pitch range, or use a bigger angle step: the number of throws drops fast. A higher `lineup_scan_speed` or `lineup_max_projectiles` doesn't automatically make a scan faster, but depending on your PC specs playing around with the values could help.
-
+ 
 **Q13: Can I reposition the keypress overlay?**
-
+ 
 > Yes. In the settings window (VISUALS > Keypress overlay), click MOVE. Pick up the box, move the mouse, click to drop it, and press [USE] to confirm.
-
-
+ 
+ 
 **Q14: I found a bug or have an idea. Where do I go?**
-
+ 
 > For bugs open a ticket on here on github. Enable DebugMode if possible and attach the your console log and a screenshot if possible. For feature discussions join  [CSAFAP Discord](https://discord.com/invite/FdRTp3XaCG).
-
+ 
 ---
-
+ 
 ## Pricing
-
+ 
 **PracticeUtils is strictly non-commercial, so absolutely free!**
-
+ 
 I've created this project as an easy-to-install and easy-to-use alternative to all the subscription based cssharp practice tools.
-
+ 
 If you want to support this passion project, feel free to leave a star.
-
+ 
 If you insist on leaving a donation: [**Steam Trade Link**](https://steamcommunity.com/tradeoffer/new/?partner=147615456&token=BeNwKutA)
-
+ 
 ## Credits
-
+ 
 | | |
 |---|---|
 | **.FNScence** | Check out the 'CSAFAP HUB' website and his youtube channel for hundreds of grenade lineups and advanced strategies! His work brought me into cs2 configs. |
@@ -413,16 +415,16 @@ If you insist on leaving a donation: [**Steam Trade Link**](https://steamcommuni
 | **ValveResourceFormat** | Thanks to all the people working on the 'Source 2 Viewer'. Developing this script wouldn't be possible without their amazing work. |
 | **Aveyo** | I learned some advanced console tech from his cfgs. The logflag toggle is stolen from his benchmark config. |
 | **LLMs** | Deepseek and Claude were used to speed up the Development. Kokoro was used to generate the AI voices. |
-
+ 
 ## Links
-
+ 
 | | |
 |---|---|
 | [**DISCORD**](https://discord.com/invite/FdRTp3XaCG) | For discussions and questions about PracticeUtils join the CSAFAP discord server. Read the rules and behave. |
 | [**YOUTUBE**](https://www.youtube.com/@xLeiti) | Here you can see new WIP features before they get officially released to PracticeUtils. |
 | [**CSAFAP HUB**](https://csafap.com) | The all-in-one CS2 library for meta nades, strategies, instant cheat sheets, gameplay guides and much more. |
-
+ 
 ---
-
-
-[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+ 
+ 
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-lightgrey.svg)](https://polyformproject.org/licenses/noncommercial/1.0.0)
