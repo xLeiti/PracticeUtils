@@ -450,6 +450,10 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
  
 > 1. **Target**: first you need to define at least one target zone. Open the **Target** menu for that.
 > 2. **Scan**: set the yaw and pitch range and the angle step, then throw a grenade. Its technique (left, right or both clicks, jump, duck, W / A / S / D jump throws) is used for every simulated throw.
+
+> [!TIP]
+> Use [INSPECT] for desubticked W-Jumpthrows. Without desubticking W-Jumpthrows are very inaccurate, leading to distorted scan results.
+
 > 3. Wait for the scan. [RELOAD] aborts and jumps to the **Results** menu if lineups were already found, [INSPECT] hides the simulated grenades.
 > 4. **Results**: step through the throws that landed in a zone; [USE] teleports you to the lineup. **Dump** prints them all to the console as setpos lines.
  
