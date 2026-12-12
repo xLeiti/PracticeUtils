@@ -4,7 +4,7 @@ A practice sandbox for **Counter-Strike 2**, built only with tools provided by V
  
 > **Author:** Leiti
  
-PracticeUtils turns any map into your own practice server. Save positions and jump between them, place and control bots, rethrow every grenade from a rolling grenade history, record whole executes with up to ten players and play them back, or let LineupFinder search for throws that land exactly where you want them to land. Further QoL improvements include NoBlind, QuickSpectate, QuickTeamSwitch, RestoreProps, a Keypress-Overlay and an extensive grenade and damage logging.
+PracticeUtils turns any map into your own practice server. Save positions and jump between them, place and control bots, rethrow every grenade from a rolling grenade history, record whole executes with up to ten players and play them back, or let LineupFinder search for throws that land exactly where you want them to land. Further QoL improvements include NoBlind, QuickSpectate, QuickTeamSwitch, RestoreProps, a Keypress-Overlay and extensive grenade and damage logging.
  
 <img width="1920" height="1080" alt="20CDF0~1" src="https://github.com/user-attachments/assets/90d632a9-a3d7-4c5a-b501-63f4cdf3ea56" />
  
@@ -69,7 +69,7 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
  
 <img width="1920" height="1080" alt="20261212013723_1" src="https://github.com/user-attachments/assets/74ad76c4-6358-466f-9d3c-47220e26ed13" />
 
-*Easily create CSAFAP Hub Lineups with the export tool.*
+*Easily create CSAFAP HUB lineups with the export tool.*
  
 <img width="1920" height="1080" alt="20261212014359_1" src="https://github.com/user-attachments/assets/97f8c66d-a0a9-4a06-beb4-95484852694b" />
 
@@ -162,7 +162,7 @@ Search the file for **`<YOUR_`** (<kbd>Ctrl</kbd> + <kbd>F</kbd>) and replace ev
 
 Save the file. That's it. Start Counter-Strike 2 and the config loads automatically.
 
-Join a offline map and press your `+practiceutils` key. Enjoy!
+Join an offline map and press your `+practiceutils` key. Enjoy!
  
 ---
  
@@ -177,7 +177,7 @@ Press **[RELOAD]** to open the toolbar. The hint line at the bottom of the scree
 | [INSPECT] | A second action in some menus (delete, teleport, ...). |
 | `menu_left` / `menu_right` | Move through the menu. |
 
-The toolbar is built so your mouse focus is never unnecessarily taken away. Instead of navigating bulky menus, you control everything with the keys above—keeping your hands on your mouse and keyboard at all time.
+The toolbar is built so your mouse focus is never unnecessarily taken away. Instead of navigating bulky menus, you control everything with the keys above—keeping your hands on your mouse and keyboard at all times.
 
 Almost everything also has a console command. Type `practiceutils` in the console for the full list.
  
@@ -358,8 +358,8 @@ Change them in the settings window, or with `settings --<setting> <value>`. To k
  
 ## Custom spawns
  
-On unsuported maps the script automatically places spawnssquares at any spawn location, that includes wingman and casual spawns. 
-For only competitive spawns you can add official support to a map, by creating a map‑specific cfg file at `\game\csgo\cfg\practiceutils\maps`.
+On unsupported maps the script automatically places spawn squares at any spawn location, including wingman and casual spawns. 
+For only competitive spawns, you can add official support to a map by creating a map-specific cfg file in `\game\csgo\cfg\practiceutils\maps`.
  
 Spawns are added with this command:
  
@@ -372,7 +372,7 @@ settings --addspawn { label "..." id "..." origin "x y z" angles "pitch yaw roll
 - `origin`, `angles`: where you spawn and where you look.
 - `color`: the square's color.
 - `idangle` (optional): how the number and square are turned. The default is `0 0 0`.
-- `idcolor` (optional): how the number is  colored. The default is white at half the square's alpha.
+- `idcolor` (optional): how the number is colored. The default is white at half the square's alpha.
  
 ```
 settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angles "0 -27 0" color "222 155 53 255" }
@@ -386,7 +386,7 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
  
 **Q1: Is it safe to use PracticeUtils?**
  
-> Yes. PracticeUtils is built completely with tools provided by valve. It requires sv_cheats 1 to work, so it's limited to your local practice server.
+> Yes. PracticeUtils is built completely with tools provided by Valve. It requires sv_cheats 1 to work, so it's limited to your local practice server.
  
 **Q2: Does it work on workshop maps?**
  
@@ -394,7 +394,7 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
  
 **Q3: I get an error when trying to `exec practiceutils/main`, or when starting the game...?**
  
-> If you get following error, you put the practiceutils folder at the wrong location.
+> If you get the following error, you put the practiceutils folder in the wrong location.
 >
 > ```
 > exec practiceutils/main
@@ -411,7 +411,7 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
 >
 > `..\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg\practiceutils-main\practiceutils` ❌ 
 >
-> If you are on Liunx, make sure you wrote `exec practiceutils/main` correctly, as it is case sensitive.
+> If you are on Linux, make sure you wrote `exec practiceutils/main` correctly, as it is case-sensitive.
  
 **Q4: Does it support multiplayer? Can my friends join me?**
  
@@ -419,7 +419,7 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
  
 **Q5: How do I open the toolbar?**
  
-> First activate PracticeUtils with `+practiceutils` or your defined bind, if not done already. Then press [RELOAD]. Navigate the toolbar with `menu_left` / `menu_right`, [USE] selects, [RELOAD] goes back. The line at the bottom of the screen always shows the keys for whatever is open. `menu_left` / `menu_right` need to be bound in the main.cfg. See [Installation](#installation)
+> First activate PracticeUtils with `+practiceutils` or your defined bind, if not done already. Then press [RELOAD]. Navigate the toolbar with `menu_left` / `menu_right`, [USE] selects, [RELOAD] goes back. The line at the bottom of the screen always shows the keys for whatever is open. `menu_left` / `menu_right` need to be bound in the main.cfg. See [Installation](#installation).
  
 **Q6: How do I see all commands?**
  
@@ -444,7 +444,7 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
  
 **Q10: How do I share a replay?**
  
-> Press EXPORT in REPLAY. The replays are written into the console; follow the instructions on screen to save them as a file ("Save to Log"). This file then can be shared with anyone. To load a replay file, press IMPORT and type the file name in the chat.
+> Press EXPORT in REPLAY. The replays are written into the console; follow the instructions on screen to save them as a file ("Save to Log"). This file can then be shared with anyone. To load a replay file, press IMPORT and type the file name in the chat.
  
 **Q11: How do I use LineupFinder?**
  
@@ -464,7 +464,7 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
  
 **Q14: I found a bug or have an idea. Where do I go?**
  
-> For bugs open a ticket here on github. Enable DebugMode if possible and attach the your console log and a screenshot/recording. For feature discussions join  [CSAFAP Discord](https://discord.com/invite/FdRTp3XaCG).
+> For bugs, open an issue here on GitHub. Enable DebugMode if possible and attach your console log and a screenshot/recording. For feature discussions join [CSAFAP Discord](https://discord.com/invite/FdRTp3XaCG).
  
 ---
  
@@ -472,7 +472,7 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
  
 **PracticeUtils is strictly non-commercial, so absolutely free!**
  
-I've created this project as an easy-to-install and easy-to-use alternative to all the subscription based practice tools, which are usually written in cssharp.
+I've created this project as an easy-to-install and easy-to-use alternative to all the subscription-based practice tools, which are usually written in CounterStrikeSharp.
  
 If you want to support this passion project, feel free to leave a star on this repo.
  
@@ -482,12 +482,12 @@ If you insist on leaving a donation: [**Steam Trade Link**](https://steamcommuni
  
 | | |
 |---|---|
-| **.FNScence** | Check out the 'CSAFAP HUB' website and his youtube channel for hundreds of grenade lineups and advanced strategies! His work brought me into cs2 configs. |
+| **.FNScence** | Check out the 'CSAFAP HUB' website and his YouTube channel for hundreds of grenade lineups and advanced strategies! His work brought me into CS2 configs. |
 | **SneakyBikiMeh** | Helped a lot with feedback, ideas and styling. Watch out for 'Pragwee' - another cfg + cs_script project pushing the limits of what's possible. |
-| **Mii Fanboy** | Check out his cs_script tutorial series on youtube. Episode 10 'Run your scripts in any map easily' inspired me to create PracticeUtils. |
+| **Mii Fanboy** | Check out his cs_script tutorial series on YouTube. Episode 10 'Run your scripts in any map easily' inspired me to create PracticeUtils. |
 | **ValveResourceFormat** | Thanks to all the people working on the 'Source 2 Viewer'. Developing this script wouldn't be possible without their amazing work. |
 | **Aveyo** | I learned some advanced console tech from his cfgs. The logflag toggle is stolen from his benchmark config. |
-| **LLMs** | Deepseek and Claude were used to speed up the Development. |
+| **LLMs** | DeepSeek and Claude were used to speed up the development. |
 | **TTS** | Kokoro was used to generate the AI voices. |
  
 ## Links
