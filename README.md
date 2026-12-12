@@ -91,7 +91,73 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
  
 ## Installation
  
-> **To do:** installation instructions.
+### 0. Download PracticeUtils
+
+On this page, click the green **Code** button and choose **Download ZIP**.
+
+<img width="1280" height="720" alt="0-download-zip" src="https://github.com/user-attachments/assets/a70ecae8-571f-4737-8d01-b3901ad765b4" />
+
+### 1. Open the game properties
+
+In your Steam **Library**, right-click **Counter-Strike 2** and choose **Properties...**
+
+<img width="1280" height="720" alt="1-open-properties (1)" src="https://github.com/user-attachments/assets/3febd512-de4e-4c71-a149-d64012b9a554" />
+
+### 2. Add the launch options
+
+On the **General** tab, scroll down to **Launch Options** and add:
+
+```
+-disable_workshop_command_filtering +exec practiceutils/main
+```
+
+<img width="1280" height="720" alt="2-launch-options (1)" src="https://github.com/user-attachments/assets/488ecde1-bcf8-48d5-853c-07c62caf9fcb" />
+
+### 3. Open the game folder
+
+Still in Properties, go to **Installed Files** and click **Browse...**
+
+<img width="1280" height="720" alt="3-browse-files (1)" src="https://github.com/user-attachments/assets/a42a3d5a-2fc5-432c-a35d-396489d320d2" />
+
+### 4. Go to the `cfg` folder
+
+Open **`game`** → **`csgo`** → **`cfg`**.
+
+With a default Steam install, the full path is:
+
+```
+C:\Program Files (x86)\Steam\steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg
+```
+
+<img width="1280" height="720" alt="4-open-cfg-folder (1)" src="https://github.com/user-attachments/assets/164a7616-ad6c-40fd-8251-ff6a5857c28b" />
+
+### 5. Copy the `practiceutils` folder
+
+Open the downloaded zip and drag the **`practiceutils`** folder into `cfg`.
+
+<img width="1280" height="720" alt="5-copy-practiceutils" src="https://github.com/user-attachments/assets/bdc76422-4a08-48e6-b5fb-6d57efcfb54b" />
+
+> [!IMPORTANT]
+> Make sure `main.cfg` sits directly inside `cfg\practiceutils\` and not in a nested folder like `cfg\practiceutils\practiceutils\`.
+
+### 6. Open `main.cfg`
+
+Open **`cfg\practiceutils\main.cfg`** in the text editor of your choice. We use VS Code: right-click `main.cfg` → **Open with Code**.
+
+<img width="1280" height="720" alt="6-open-main-cfg" src="https://github.com/user-attachments/assets/68985e10-b93f-4d46-82bb-46c19fde222e" />
+
+### 7. Set your binds
+
+Search the file for **`<YOUR_`** (<kbd>Ctrl</kbd> + <kbd>F</kbd>) and replace every placeholder, including the `< >`, with your own keys and binds. Each section in the file explains what goes there.
+
+```diff
+- bind "<YOUR_KEY>" "+practiceutils"
++ bind "n" "+practiceutils"
+```
+
+<img width="1280" height="720" alt="7-edit-binds" src="https://github.com/user-attachments/assets/aadaeb3e-4820-4acb-99de-ad6e7447fb21" />
+
+Save the file. That's it. Start Counter-Strike 2 and the config loads automatically.
  
 ---
  
@@ -105,7 +171,9 @@ Press **[RELOAD]** to open the toolbar. The hint line at the bottom of the scree
 | [USE] | Selects, runs or toggles. |
 | [INSPECT] | A second action in some menus (delete, teleport, ...). |
 | `menu_left` / `menu_right` | Move through the menu. |
- 
+
+The toolbar is built so your mouse focus is never unnecessarily taken away. Instead of navigating bulky menus, you control everything with the keys above—keeping your hands on your mouse and keyboard at all times.
+
 Almost everything also has a console command. Type `practiceutils` in the console for the full list.
  
 ---
