@@ -1,0 +1,159 @@
+<!-- kv3 encoding:text:version{e21c7f3c-8a33-41c5-9977-a76d3a32aa0d} format:generic:version{7412167c-06e9-4698-aff2-e63eb59037e7} -->
+{
+    config = "cfg/practiceutils/bt_config.kv3"
+    root =
+    {
+        type = "parallel"
+        children =
+        [
+            // DUCK - crouched while an info_choreo_anchor is on the bot. Built like ATTACK (inner repeat while the anchor is
+            // there, one tick per check without it): the old build (sensor > crouch / standup, then a wait, in a sequencer)
+            // only looked at the sensor once per loop and was 0-5 ticks late, press and release alike.
+            {
+                type = "decorator_repeat"
+                amount = 999999999
+                child =
+                {
+                    type = "decorator_sensor"
+                    output = "CrouchSensor"
+                    class_name = "info_choreo_anchor"
+                    entity_type_filter = "CLASSNAME"
+                    shape = { type = "sensor_shape_sphere" radius = 30.0 }
+                    child =
+                    {
+                        type = "selector"
+                        children =
+                        [
+                            {
+                                type = "condition_is_empty"
+                                input = "CrouchSensor"
+                                negated = 1
+                                child = { type = "decorator_repeat" child = { type = "action_crouch" } }
+                            },
+                            {
+                                type = "sequencer"
+                                children =
+                                [
+                                    { type = "action_standup" },
+                                    { type = "action_wait" wait_time_min = 0.015625 wait_time_max = 0.015625 }
+                                ]
+                            }
+                        ]
+                    }
+                }
+            },
+
+            // ATTACK - held while an info_target_choreo is on the bot (inner repeat = no gap between ticks, like Valve's bomb plant)
+            {
+                type = "decorator_repeat"
+                amount = 999999999
+                child =
+                {
+                    type = "decorator_sensor"
+                    output = "ShootSensor"
+                    class_name = "info_target_choreo"
+                    entity_type_filter = "CLASSNAME"
+                    shape = { type = "sensor_shape_sphere" radius = 30.0 }
+                    child =
+                    {
+                        type = "selector"
+                        children =
+                        [
+                            {
+                                type = "condition_is_empty"
+                                input = "ShootSensor"
+                                negated = 1
+                                child = { type = "decorator_repeat" child = { type = "action_pull_trigger" } }
+                            },
+                            { type = "action_wait" wait_time_min = 0.015625 wait_time_max = 0.015625 }
+                        ]
+                    }
+                }
+            },
+
+            // ATTACK2 - held while an info_data is on the bot
+            {
+                type = "decorator_repeat"
+                amount = 999999999
+                child =
+                {
+                    type = "decorator_sensor"
+                    output = "SecondaryAttackSensor"
+                    class_name = "info_data"
+                    entity_type_filter = "CLASSNAME"
+                    shape = { type = "sensor_shape_sphere" radius = 30.0 }
+                    child =
+                    {
+                        type = "selector"
+                        children =
+                        [
+                            {
+                                type = "condition_is_empty"
+                                input = "SecondaryAttackSensor"
+                                negated = 1
+                                child = { type = "decorator_repeat" child = { type = "action_secondary_attack" } }
+                            },
+                            { type = "action_wait" wait_time_min = 0.015625 wait_time_max = 0.015625 }
+                        ]
+                    }
+                }
+            },
+
+            // USE - held while an info_dynamic_shadow_hint_box is on the bot (like Valve's defuse)
+            {
+                type = "decorator_repeat"
+                amount = 999999999
+                child =
+                {
+                    type = "decorator_sensor"
+                    output = "UseSensor"
+                    class_name = "info_dynamic_shadow_hint_box"
+                    entity_type_filter = "CLASSNAME"
+                    shape = { type = "sensor_shape_sphere" radius = 30.0 }
+                    child =
+                    {
+                        type = "selector"
+                        children =
+                        [
+                            {
+                                type = "condition_is_empty"
+                                input = "UseSensor"
+                                negated = 1
+                                child = { type = "decorator_repeat" child = { type = "action_use" } }
+                            },
+                            { type = "action_wait" wait_time_min = 0.015625 wait_time_max = 0.015625 }
+                        ]
+                    }
+                }
+            },
+
+            // INSPECT - pressed while an info_dynamic_shadow_hint is on the bot (the script removes it after the first press)
+            {
+                type = "decorator_repeat"
+                amount = 999999999
+                child =
+                {
+                    type = "decorator_sensor"
+                    output = "InspectSensor"
+                    class_name = "info_dynamic_shadow_hint"
+                    entity_type_filter = "CLASSNAME"
+                    shape = { type = "sensor_shape_sphere" radius = 30.0 }
+                    child =
+                    {
+                        type = "selector"
+                        children =
+                        [
+                            {
+                                type = "condition_is_empty"
+                                input = "InspectSensor"
+                                negated = 1
+                                child = { type = "action_inspect_current_weapon" }
+                            },
+                            { type = "action_wait" wait_time_min = 0.015625 wait_time_max = 0.015625 }
+                        ]
+                    }
+                }
+            }
+        ]
+    }
+}
