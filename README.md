@@ -4,7 +4,7 @@ A practice sandbox for **Counter-Strike 2**, built only with tools provided by V
  
 > **Author:** Leiti
  
-PracticeUtils turns any map into your own practice server. Save positions and jump between them, place and control bots, rethrow every grenade from a rolling grenade history, record whole executes with up to ten players and play them back, or let LineupFinder search for throws that land exactly where you want them to land. Further QoL improvements include NoBlind, QuickSpectate, QuickTeamSwitch, RestoreProps, a Keypress-Overlay and extensive grenade and damage logging.
+PracticeUtils turns any map into your own practice server. Save positions and jump between them, place and control bots, rethrow every grenade from a rolling grenade history, record whole executes with up to ten players and play them back, or let LineupFinder search for throws that land exactly where you want them to land. Further QoL improvements include NoBlind, QuickSpectate, QuickTeamSwitch, RestoreProps, a Keypress-Overlay, a Strafe-Graph and extensive grenade and damage logging.
  
 <img width="1920" height="1080" alt="20CDF0~1" src="https://github.com/user-attachments/assets/90d632a9-a3d7-4c5a-b501-63f4cdf3ea56" />
  
@@ -35,12 +35,13 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
 - **Export to CSAFAP**: a checklist that sets up the pictures and the position for a CSAFAP HUB lineup.
 - **Replays**: record executes with up to 10 players and let bots play them back. Loop, pause, manage the roles, export and share them.
 - **LineupFinder**: mark target zones, throw once, and the script simulates throws around your angle to find the ones that land there.
-- **Logging**: damage, flash duration, grenade air time, who spotted whom first and counter-strafe speed in a message feed, plus floating damage numbers.
+- **Logging**: damage, flash duration, grenade air time and who spotted whom first in a message feed, plus floating damage numbers.
 - **Visuals**: X-Ray, NoBlind, zoom, the grenade preview camera, trails, a camera that follows your grenade, wallbang impacts and the C4 damage preview.
 - **Practice helpers**: noclip, godmode, health regeneration, kevlar mending, clearing grenades, and repairing broken windows and doors.
 - **QuickSpectate and QuickTeamSwitch**: press [TAB] on a player to spectate them, and switch teams without losing your position.
 - **Weapon menu**: every weapon and every knife.
 - **Keypress overlay**: your keys, speed and position on screen, wherever you want it.
+- **Strafe graph**: your speed over the last 5 seconds, colored by whether you could shoot accurately. Every shot is marked (accurate, inaccurate or a hit), every jump shows whether it gained speed, plus your top speed and perfs in a row.
 - **Settings window**: every setting with a description, the message history and the changelog.
  
 ---
@@ -62,6 +63,10 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
 <img width="1920" height="1080" alt="20261212012524_1" src="https://github.com/user-attachments/assets/4c90811f-56db-420f-89ad-1b2a37919daa" />
 
 *LineupFinder: Searching for throws into the target zones.*
+
+<img width="2560" height="1440" alt="20261221163120_1" src="https://github.com/user-attachments/assets/92f70a66-cb24-425a-94c5-cc6878f60e53" />
+
+*LineupFinder: The scan range on screen while you line up the reference throw.* 
  
 <img width="1920" height="1080" alt="20261212013114_1" src="https://github.com/user-attachments/assets/562a9f84-2820-4d31-a06e-ee820d2f479b" />
 
@@ -71,13 +76,17 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
 
 *Easily create CSAFAP HUB lineups with the export tool.*
  
-<img width="1920" height="1080" alt="20261212014359_1" src="https://github.com/user-attachments/assets/97f8c66d-a0a9-4a06-beb4-95484852694b" />
+<img width="2560" height="1440" alt="20261221163447_1" src="https://github.com/user-attachments/assets/9362c411-febf-4bb7-b9aa-3b008dbb9896" />
 
-*Damage, flashes, air time, spotted and counter-strafe logging.*
+*Damage, flashes, air time and spotted logging.*
  
 <img width="1920" height="1080" alt="20261212014647_1" src="https://github.com/user-attachments/assets/6c0ee5a0-355b-4939-a122-1e63cba7350f" />
 
 *See keypresses, speed and position of whoever you spectate.*
+
+<img width="2560" height="1440" alt="20261221163849_1" src="https://github.com/user-attachments/assets/80b4f720-586d-4325-a8cb-319d49535736" />
+
+*Strafe graph: Speed, accuracy, shots, hits and jumps of the last 5 seconds.* -->
  
 <img width="1920" height="1080" alt="20261212014949_1" src="https://github.com/user-attachments/assets/22419646-d5b1-4665-bcb4-cec73fb5b5fb" />
 
@@ -168,7 +177,7 @@ Join an offline map and press your `+practiceutils` key. Enjoy!
  
 ## Controls
  
-Press **[RELOAD]** to open the toolbar. The hint line at the bottom of the screen always shows the keys for whatever is open.
+Press **[RELOAD]** to open the toolbar. The hint line at the bottom of the screen always shows the keys for whatever is open. If you'd rather use another key, turn off `reload_open_toolbar` and bind `prac_toolbar` instead.
  
 | Key | Action |
 |---|---|
@@ -200,6 +209,7 @@ The toolbar, the menus, the settings window and the console commands are host on
 | Rethrow buttons | own grenades | no |
 | Grenade history, air time, damage and flash lines | everybody's | everybody's |
 | Keypress overlay | own keys (ON) and the watched player's (SPEC) | the watched player's, while spectating |
+| Strafe graph | own speed, or the watched player's while spectating | no |
  
 ---
  
@@ -210,21 +220,21 @@ The toolbar, the menus, the settings window and the console commands are host on
 | **General** | |
 | `practiceutils` | Lists all commands. |
 | `-practiceutils` | Removes every entity the script created. |
-| `prac_toolbar` | Opens or closes the toolbar. |
+| `prac_toolbar [on/off]` | Opens or closes the toolbar. |
 | `prac_toolbar_focus` | Switches between the category row and the button row of the toolbar. |
 | `menu_left` / `menu_right` | Moves left / right in the open menu. |
 | `menu_use` | Activates the selected entry in the open menu. |
-| `prac_settings` | Opens or closes the settings window. |
+| `prac_settings [on/off]` | Opens or closes the settings window. |
 | `-prac_hud` | Closes the toolbar and the settings window. |
-| `prac_teleport` | Opens or closes the teleport menu. |
-| `weaponmenu` / `wmenu` | Opens or closes the weapon menu. |
+| `prac_teleport [on/off]` | Opens or closes the teleport menu. |
+| `weaponmenu` / `wmenu` `[on/off]` | Opens or closes the weapon menu. |
 | **Positions** | |
 | `savepos` | Saves your position, view, stance, weapon and team. |
 | `loadpos --pos <n> --player <name\|me>` | Teleports a player to a saved position. |
 | `backpos` | Teleports you to where you were before your last teleport. Again: back there. |
 | `listpos` | Lists the saved positions. |
 | `clearpos [index]` | Deletes one saved position, or all of them without an index. |
-| `managepos` | Opens or closes the POS MANAGE menu. |
+| `managepos [on/off]` | Opens or closes the POS MANAGE menu. |
 | `tp [source] <target>` | Teleports the source (default: you) to the target. |
 | `swap [player]` | Swaps positions with the player in your crosshair or the named one. |
 | `printpos` | Prints your position and angles. |
@@ -246,21 +256,25 @@ The toolbar, the menus, the settings window and the console commands are host on
 | `kickbots` | Kicks all bots. |
 | **Grenades** | |
 | `rethrow [type]` | Rethrows your last grenade, or your last `smoke`, `flash`, `he`, `molotov` or `decoy`. |
-| `rethrow_history` | Opens or closes the grenade history. |
+| `rethrow_history [on/off]` | Opens or closes the grenade history. |
+| `clearnades` | Clears all grenades, smokes and fires included. |
+| `csafap_export [on/off]` | Opens or closes EXPORT TO CSAFAP. |
 | `screenshot_callback` | Bind it together with your screenshot key: EXPORT TO CSAFAP's photo mode then ends right after the screenshot. |
 | **Replay** | |
 | `execute_record` | Starts or stops a recording. |
 | `execute_play` | Starts the replay, or aborts it (countdown included). |
 | `execute_pause` | Pauses or unpauses the replay. |
 | `execute_loop [on/off]` | The replay starts over when it ends or all its bots are dead. |
-| `execute_manage` | Opens or closes REPLAY MANAGE. |
+| `execute_manage [on/off]` | Opens or closes REPLAY MANAGE. |
+| `execute_export [on/off]` | Opens or closes EXPORT REPLAY: writes all replays into the console, to save them as a file. |
+| `execute_import [on/off]` | Opens or closes IMPORT REPLAY: loads a replay file saved with EXPORT REPLAY. |
 | `execute_clear_last` | Deletes the last recording. |
 | `execute_clear_all` | Deletes all recordings. |
 | **LineupFinder** | |
 | `lineup_target [1-6]` | Opens the target zone editor, optionally with a zone selected. |
-| `lineup_scan` | Opens the scan setup (yaw, pitch, step). Throw a grenade to start. |
+| `lineup_scan [on/off]` | Opens the scan setup (yaw, pitch, step). Throw a grenade to start. |
 | `lineup_abort` | Aborts a running scan. |
-| `lineup_menu` | Opens or closes the results. |
+| `lineup_menu [on/off]` | Opens or closes the results. |
 | `lineup_dump` | Prints all found lineups to the console and opens it. |
 | `lineup_clear` | Deletes all zones and results. |
 | **Toggles** | |
@@ -273,7 +287,7 @@ The toolbar, the menus, the settings window and the console commands are host on
 | `printflash [on/off]` | Flash duration lines. |
 | `printnade [on/off]` | Grenade air time lines. |
 | `printspotted [on/off]` | Who spotted whom first. |
-| `printcounterstrafe [on/off]` | Speed at the first shot of a burst. |
+| `strafegraph [on/off]` | The strafe graph. |
 | **Map props** | |
 | `repair_props` | Respawns every broken prop (`prop_dynamic`, `prop_door_rotating`). |
 | `autorepair_props [on/off]` | Repairs props as soon as they break. |
@@ -337,10 +351,8 @@ Change them in the settings window, or with `settings --<setting> <value>`. To k
 | `pip_preview` | on | on/off | Grenade preview camera. |
 | `grenade_trails` | on | on/off | Grenade flight trails. |
 | `follow_nades` | off | on/off | A fullscreen camera follows your grenade. |
-| `keypresses` | spec | off/spec/on (0-2) | Keypress overlay: off, only while spectating, or always. |
-| `keypresses_x` | 5 | 0-8191 | Overlay position from the left edge (set it with MOVE in the settings window). |
-| `keypresses_y` | 690 | 0-8191 | Overlay position from the top edge. |
 | `toolbar_help` | on | on/off | The help line above the toolbar. |
+| `reload_open_toolbar` | on | on/off | [RELOAD] opens the toolbar. Off: bind `prac_toolbar` to a key instead. |
 | **SOUNDS** | | | |
 | `play_sounds` | on | on/off | Play the script's sounds. Off: no sounds at all. |
 | `sound_volume` | 0.2 | 0-1 | Volume of the host's sounds (sets `snd_toolvolume` before each one). |
@@ -351,8 +363,16 @@ Change them in the settings window, or with `settings --<setting> <value>`. To k
 | `print_flash` | on | on/off | Flash duration lines. |
 | `print_nade` | on | on/off | Grenade air time lines. |
 | `print_spotted` | off | on/off | Who spotted whom first. |
-| `print_counterstrafe` | off | on/off | Speed at the first shot of a burst. |
 | `message_lifetime` | 8 | 1-60 s | How long a line stays in the message feed. |
+| `strafe_graph` | off | on/off | Your speed of the last 5 s, with your shots and jumps rated. |
+| `strafe_graph_x` | 0 | -2047 to 2047 | Graph position right of its place above the toolbar (set it with MOVE in the settings window). |
+| `strafe_graph_y` | 0 | -2047 to 2047 | Graph position below its place above the toolbar. |
+| `strafe_graph_footsteps` | on | on/off | A blue line at 135 u/s, the speed from which your steps can be heard. |
+| `strafe_graph_pause` | off | on/off | Stops after 0.5 s standing still, so your last movement stays in view. |
+| `strafe_graph_share_toolbar` | off | on/off | Sits in the toolbar's place and gives way while the toolbar is open. |
+| `keypresses` | spec | off/spec/on (0-2) | Keypress overlay: off, only while spectating, or always. |
+| `keypresses_x` | 5 | 0-8191 | Overlay position from the left edge (set it with MOVE in the settings window). |
+| `keypresses_y` | 690 | 0-8191 | Overlay position from the top edge. |
  
 ---
  
@@ -419,7 +439,7 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
  
 **Q5: How do I open the toolbar?**
  
-> First activate PracticeUtils with `+practiceutils` or your defined bind, if not done already. Then press [RELOAD]. Navigate the toolbar with `menu_left` / `menu_right`, [USE] selects, [RELOAD] goes back. The line at the bottom of the screen always shows the keys for whatever is open. `menu_left` / `menu_right` need to be bound in the main.cfg. See [Installation](#installation).
+> First activate PracticeUtils with `+practiceutils` or your defined bind, if not done already. Then press [RELOAD]. Navigate the toolbar with `menu_left` / `menu_right`, [USE] selects, [RELOAD] goes back. The line at the bottom of the screen always shows the keys for whatever is open. `menu_left` / `menu_right` need to be bound in the main.cfg. See [Installation](#installation). If you'd rather open it with another key, turn off `reload_open_toolbar` and bind `prac_toolbar`.
  
 **Q6: How do I see all commands?**
  
@@ -449,7 +469,7 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
 **Q11: How do I use LineupFinder?**
  
 > 1. **Target**: first you need to define at least one target zone. Open the **Target** menu for that.
-> 2. **Scan**: set the yaw and pitch range and the angle step, then throw a grenade. Its technique (left, right or both clicks, jump, duck, W / A / S / D jump throws) is used for every simulated throw.
+> 2. **Scan**: set the yaw and pitch range and the angle step, then throw a grenade. Its technique (left, right or both clicks, jump, duck, W / A / S / D jump throws) is used for every simulated throw. While you line up the throw, the scan range is drawn on screen.
 
 > [!TIP]
 > Use [INSPECT] for desubticked W-Jumpthrows. Without desubticking W-Jumpthrows are very inaccurate, leading to distorted scan results.
@@ -461,9 +481,9 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
  
 > Scan a smaller yaw and pitch range, or use a bigger angle step: the number of throws drops fast. A higher `lineup_scan_speed` or `lineup_max_projectiles` doesn't automatically make a scan faster, but depending on your PC specs playing around with the values could help.
  
-**Q13: Can I reposition the keypress overlay?**
+**Q13: Can I reposition the keypress overlay or the strafe graph?**
  
-> Yes. In the settings window (VISUALS > Keypress overlay), click MOVE. Pick up the box, move the mouse, click to drop it, and press [USE] to confirm.
+> Yes. In the settings window (LOGGING > Keypress overlay or Strafe graph), click MOVE. Pick up the box, move the mouse, click to drop it, and press [USE] to confirm.
  
  
 **Q14: I found a bug or have an idea. Where do I go?**
@@ -490,6 +510,7 @@ If you insist on leaving a donation: [**Steam Trade Link**](https://steamcommuni
 | [**SneakyBikiMeh**](https://github.com/sneakybikimeh) | Helped a lot with feedback, ideas and styling. Watch out for 'Pragwee' - another cfg + cs_script project pushing the limits of what's possible. |
 | [**Mii Fanboy**](https://www.youtube.com/@miifanboy) | Check out his cs_script tutorial series on YouTube. Episode 10 'Run your scripts in any map easily' inspired me to create PracticeUtils. |
 | [**ValveResourceFormat**](https://github.com/ValveResourceFormat) | Thanks to all the people working on the 'Source 2 Viewer'. Developing this script wouldn't be possible without their amazing work. |
+| [**HOUNGOUNGAGNE**](https://www.youtube.com/@HOUNGOUNGAGNE69) | Our strafe graph is heavily inspired by HOUNGOUNGAGNE's COPE. Check out his YouTube channel and his amazing COPE workshop map. |
 | [**Aveyo**](https://github.com/AveYo) | I learned some advanced console tech from his cfgs. The logflag toggle is stolen from his benchmark config. |
 | **LLMs** | DeepSeek and Claude were used to speed up the development. |
 | **TTS** | Kokoro was used to generate the AI voices. |
