@@ -76,7 +76,7 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
 
 *Easily create CSAFAP HUB lineups with the export tool.*
  
-<img width="2560" height="1440" alt="20261221163447_1" src="https://github.com/user-attachments/assets/9362c411-febf-4bb7-b9aa-3b008dbb9896" />
+<img width="2560" height="1440" alt="20261221163849_1" src="https://github.com/user-attachments/assets/80b4f720-586d-4325-a8cb-319d49535736" />
 
 *Damage, flashes, air time and spotted logging.*
  
@@ -84,7 +84,7 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
 
 *See keypresses, speed and position of whoever you spectate.*
 
-<img width="2560" height="1440" alt="20261221163849_1" src="https://github.com/user-attachments/assets/80b4f720-586d-4325-a8cb-319d49535736" />
+<img width="2560" height="1440" alt="20261221163447_1" src="https://github.com/user-attachments/assets/9362c411-febf-4bb7-b9aa-3b008dbb9896" />
 
 *Strafe graph: Speed, accuracy, shots, hits and jumps of the last 5 seconds.* -->
  
