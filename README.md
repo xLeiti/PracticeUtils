@@ -39,7 +39,7 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
 - **Visuals**: X-Ray, NoBlind, zoom, the grenade preview camera, trails, a camera that follows your grenade, wallbang impacts and the C4 damage preview.
 - **Practice helpers**: noclip, godmode, health regeneration, kevlar mending, clearing grenades, and repairing broken windows and doors.
 - **QuickSpectate and QuickTeamSwitch**: press [TAB] on a player to spectate them, and switch teams without losing your position.
-- **Weapon menu**: every weapon and every knife.
+- **Weapon menu**: every weapon, item and every knife.
 - **Keypress overlay**: your keys, speed and position on screen, wherever you want it.
 - **Strafe graph**: your speed over the last 5 seconds, colored by whether you could shoot accurately. Every shot is marked (accurate, inaccurate or a hit), every jump shows whether it gained speed, plus your top speed and perfs in a row.
 - **Settings window**: every setting with a description, the message history and the changelog.
