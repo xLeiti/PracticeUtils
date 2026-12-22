@@ -86,7 +86,7 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
 
 <img width="2560" height="1440" alt="20261221163447_1" src="https://github.com/user-attachments/assets/9362c411-febf-4bb7-b9aa-3b008dbb9896" />
 
-*Strafe graph: Speed, accuracy, shots, hits and jumps of the last 5 seconds.* -->
+*Strafe graph: Speed, accuracy, shots, hits and jumps of the last 5 seconds.*
  
 <img width="1920" height="1080" alt="20261212014949_1" src="https://github.com/user-attachments/assets/22419646-d5b1-4665-bcb4-cec73fb5b5fb" />
 
