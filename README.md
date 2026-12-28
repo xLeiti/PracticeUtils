@@ -36,7 +36,7 @@ PracticeUtils turns any map into your own practice server. Save positions and ju
 - **Replays**: record executes with up to 10 players and let bots play them back. Loop, pause, manage the roles, export and share them.
 - **LineupFinder**: mark target zones, throw once, and the script simulates throws around your angle to find the ones that land there.
 - **Logging**: damage, flash duration, grenade air time and who spotted whom first in a message feed, plus floating damage numbers.
-- **Visuals**: X-Ray, NoBlind, zoom, the grenade preview camera, trails, a camera that follows your grenade, wallbang impacts and the C4 damage preview.
+- **Visuals**: X-Ray, NoBlind, zoom, the grenade preview camera, trails, a camera that follows your grenade, wallbang impacts, your weapon's spread where your bullets go, glowing dots where bullets hit and the C4 damage preview.
 - **Practice helpers**: noclip, godmode, health regeneration, kevlar mending, clearing grenades, and repairing broken windows and doors.
 - **QuickSpectate and QuickTeamSwitch**: press [TAB] on a player to spectate them, and switch teams without losing your position.
 - **Weapon menu**: every weapon, item and every knife.
@@ -184,6 +184,7 @@ Press **[RELOAD]** to open the toolbar. The hint line at the bottom of the scree
 | [RELOAD] | Opens the toolbar. In a menu: back, or close. |
 | [USE] | Selects, runs or toggles. |
 | [INSPECT] | A second action in some menus (delete, teleport, ...). |
+| ESC | Closes the menus one by one. With none open it opens the game menu as usual. |
 | `menu_left` / `menu_right` | Move through the menu. |
 
 The toolbar is built so your mouse focus is never unnecessarily taken away. Instead of navigating bulky menus, you control everything with the keys above—keeping your hands on your mouse and keyboard at all times.
@@ -209,7 +210,9 @@ The toolbar, the menus, the settings window and the console commands are host on
 | Rethrow buttons | own grenades | no |
 | Grenade history, air time, damage and flash lines | everybody's | everybody's |
 | Keypress overlay | own keys (ON) and the watched player's (SPEC) | the watched player's, while spectating |
-| Strafe graph | own speed, or the watched player's while spectating | no |
+| Strafe graph | own speed, or the watched player's while spectating | own speed, or the watched player's while spectating |
+| Show spread, show game decals | yes | no |
+| Show custom impacts | everybody's | everybody's |
  
 ---
  
@@ -226,6 +229,7 @@ The toolbar, the menus, the settings window and the console commands are host on
 | `menu_use` | Activates the selected entry in the open menu. |
 | `prac_settings [on/off]` | Opens or closes the settings window. |
 | `-prac_hud` | Closes the toolbar and the settings window. |
+| `-prac_menu` | Closes only the top menu, for example the settings window first and the toolbar next. |
 | `prac_teleport [on/off]` | Opens or closes the teleport menu. |
 | `weaponmenu` / `wmenu` `[on/off]` | Opens or closes the weapon menu. |
 | **Positions** | |
@@ -287,7 +291,7 @@ The toolbar, the menus, the settings window and the console commands are host on
 | `printflash [on/off]` | Flash duration lines. |
 | `printnade [on/off]` | Grenade air time lines. |
 | `printspotted [on/off]` | Who spotted whom first. |
-| `strafegraph [on/off]` | The strafe graph. |
+| `strafegraph [on/off]` | Everybody's strafe graph. |
 | **Map props** | |
 | `repair_props` | Respawns every broken prop (`prop_dynamic`, `prop_door_rotating`). |
 | `autorepair_props [on/off]` | Repairs props as soon as they break. |
@@ -331,7 +335,7 @@ Change them in the settings window, or with `settings --<setting> <value>`. To k
 | `autorepair_delay` | 1 | 0-640 ticks | Delay before a prop is repaired (64 ticks = 1 s). |
 | `debugmode` | off | on/off | Debug output for development. |
 | **REPLAY** | | | |
-| `exec_countdown` | on | on/off | Countdown before recording and replaying. |
+| `exec_countdown` | on | on/off | Countdown before recording and replaying. Everybody who isn't in noclip is held in place until it ends. Spawn squares and position triangles still work. |
 | `exec_countdown_seconds` | 3 | 1-10 s | Length of the countdown. |
 | `exec_max_length` | 120 | 10-600 s | A recording stops by itself after this long. |
 | **LINEUPS** | | | |
@@ -353,6 +357,15 @@ Change them in the settings window, or with `settings --<setting> <value>`. To k
 | `follow_nades` | off | on/off | A fullscreen camera follows your grenade. |
 | `toolbar_help` | on | on/off | The help line above the toolbar. |
 | `reload_open_toolbar` | on | on/off | [RELOAD] opens the toolbar. Off: bind `prac_toolbar` to a key instead. |
+| `esc_close_menus` | on | on/off | ESC closes the menus one by one. Off: bind `-prac_menu` to a key instead. |
+| `show_spread` | off | on/off | Your weapon's true inaccuracy and spread where your bullets go, with a static crosshair in the center (`weapon_debug_spread_show`). |
+| `show_game_decals` | on | on/off | Show the game's bullet holes and blood (`r_csgo_render_decals`). Only changes your own screen. |
+| `show_impacts` | off | on/off | A glowing dot where the bullets of players and bots hit, visible through walls: green for an accurate shot, red for an inaccurate one. |
+| `impact_mode` | first | first/all/last (0-2) | Shows a dot at a bullet's first impact, at all of its impacts or only at its last impact. |
+| `impact_double_brightness` | off | on/off | Two effects on top of each other for every dot, so it is twice as bright. |
+| `impact_stay` | 1 | 0-5 s | How long the last dot stays when no bullet follows. |
+| `impact_trail` | 0.1 | 0-0.5 s | How long older dots take to fade out once the next bullet hits. With an AK, 0.1 shows one older dot, 0.3 three and 0.5 five. |
+| `impact_fade` | 0.5 | 0-2 s | How long the last dot takes to fade out after it has stayed. |
 | **SOUNDS** | | | |
 | `play_sounds` | on | on/off | Play the script's sounds. Off: no sounds at all. |
 | `sound_volume` | 0.2 | 0-1 | Volume of the host's sounds (sets `snd_toolvolume` before each one). |
@@ -367,6 +380,7 @@ Change them in the settings window, or with `settings --<setting> <value>`. To k
 | `strafe_graph` | off | on/off | Your speed of the last 5 s, with your shots and jumps rated. |
 | `strafe_graph_x` | 0 | -2047 to 2047 | Graph position right of its place above the toolbar (set it with MOVE in the settings window). |
 | `strafe_graph_y` | 0 | -2047 to 2047 | Graph position below its place above the toolbar. |
+| `strafe_graph_low_fps` | off | on/off | A simpler graph for more fps, drawn half as often. |
 | `strafe_graph_footsteps` | on | on/off | A blue line at 135 u/s, the speed from which your steps can be heard. |
 | `strafe_graph_pause` | off | on/off | Stops after 0.5 s standing still, so your last movement stays in view. |
 | `strafe_graph_share_toolbar` | off | on/off | Sits in the toolbar's place and gives way while the toolbar is open. |
@@ -475,7 +489,7 @@ settings --addspawn { label "[T] Spawn" id "1" origin "-2994 1312 -127.07" angle
 > Use [INSPECT] for desubticked W-Jumpthrows. Without desubticking W-Jumpthrows are very inaccurate, leading to distorted scan results.
 
 > 3. Wait for the scan. [RELOAD] aborts and jumps to the **Results** menu if lineups were already found, [INSPECT] hides the simulated grenades.
-> 4. **Results**: step through the throws that landed in a zone; [USE] teleports you to the lineup. **Dump** prints them all to the console as setpos lines.
+> 4. **Results**: step through the throws that landed in a zone; [USE] teleports you to the lineup. The dots next to the menu show if the scan steps around it hit too (grey: no hit). This helps identifying lineups with more room for error. **Dump** prints them all to the console as setpos lines.
  
 **Q12: Can I make a scan faster?**
  
@@ -524,6 +538,7 @@ Huge thanks to Becke for supporting this project with a donation 🤍
 | [**DISCORD**](https://discord.com/invite/FdRTp3XaCG) | For discussions and questions about PracticeUtils join the CSAFAP discord server. Read the rules and behave. |
 | [**YOUTUBE**](https://www.youtube.com/@xLeiti) | Here you can see new WIP features before they get officially released to PracticeUtils. |
 | [**CSAFAP HUB**](https://csafap.com) | The all-in-one CS2 library for meta nades, strategies, instant cheat sheets, gameplay guides and much more. |
+| [**PracticeAim**](https://github.com/xLeiti/PracticeAim) | Do you want to train your aim instead? Download PracticeAim - the strafe graph in its own lightweight config. |
  
 ---
  
